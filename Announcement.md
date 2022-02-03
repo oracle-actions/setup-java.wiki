@@ -12,17 +12,13 @@ jobs:
     name: 'Use latest Oracle JDK 17'
     runs-on: ubuntu-latest
     steps:
-      - name: 'Check out repository'
-        uses: actions/checkout@v2
-      - name: 'Set up JDK'
-        id: setup
-        uses: oracle-actions/setup-java@v1
+      - uses: actions/checkout@v2
+      - uses: oracle-actions/setup-java@v1
         with:
           website: oracle.com
           feature: 17
           version: latest
-      - name: 'Print Java version'
-        run: java --version
+      - run: java --version
 ```
 
 Find detailed information at <https://github.com/oracle-actions/setup-java>
