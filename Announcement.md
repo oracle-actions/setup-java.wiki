@@ -21,4 +21,15 @@ jobs:
       - run: java --version
 ```
 
-Find detailed information at <https://github.com/oracle-actions/setup-java>
+The three main inputs accepted by this action are `website`, `feature`, and `version`.
+They control which JDK build is downloaded.
+
+| Input Name | Default Value | Description                                                     |
+|------------|--------------:|-----------------------------------------------------------------|
+| `website`  |  `oracle.com` | From where the JDK should be download from.                     |
+| `feature`  |          `17` | Java feature release number or name of an Early-Access project. |
+| `version`  |      `latest` | An explicit version of a Java release.                          |
+
+Find more information about inputs at <https://github.com/oracle-actions/setup-java>
+
+_"Happy coding!"_
