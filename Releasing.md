@@ -6,3 +6,10 @@ Available tags are listed here: https://github.com/oracle-actions/setup-java/tag
 Branch `v1` is used to point to latest tag starting with `v1`, for example `v1.0.9`.
 
 This model follows the [versioning guidance for authoring and consuming actions](https://github.community/t/versioning-guidance-for-authoring-and-consuming-actions/138763).
+
+## Move `v1` to HEAD
+
+- Create PR. Should read like: _User wants to merge N commits into `v1` from `main`_
+- Verify it is fast-forward
+- Merge pull request: Create a merge commit
+
