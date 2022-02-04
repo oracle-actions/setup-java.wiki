@@ -12,4 +12,5 @@ This model follows the [versioning guidance for authoring and consuming actions]
 - Create PR. Should read like: _User wants to merge N commits into `v1` from `main`_
 - Verify it is fast-forward
 - Merge pull request: Create a merge commit
+- Confirm merge
 
