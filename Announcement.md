@@ -1,6 +1,7 @@
 # Use Oracle's JDK Builds in GitHub Actions
 
-The `oracle-actions/setup-java` action downloads a JDK built by Oracle and installs it ready-to-use in your project's workflows.
+The `oracle-actions/setup-java` action downloads a Java Development Kit (JDK) built by Oracle and installs it ready-to-use in your project's workflow.
+
 For example:
 
 ```yaml
@@ -16,18 +17,18 @@ jobs:
       - uses: oracle-actions/setup-java@v1
         with:
           website: oracle.com
-          feature: 17
+          release: 17
           version: latest
       - run: java --version
 ```
 
-The three main inputs accepted by this action are `website`, `feature`, and `version`.
+The three main inputs accepted by this action are `website`, `release`, and `version`.
 They control which JDK build is downloaded.
 
 | Input Name | Default Value | Description                                                     |
 |------------|--------------:|-----------------------------------------------------------------|
-| `website`  |  `oracle.com` | From where the JDK should be download from.                     |
-| `feature`  |          `17` | Java feature release number or name of an Early-Access project. |
+| `website`  |  `oracle.com` | From where the JDK should be downloaded from.                   |
+| `release`  |          `17` | Java feature release number or name of an Early-Access project. |
 | `version`  |      `latest` | An explicit version of a Java release.                          |
 
 Find more information about inputs at <https://github.com/oracle-actions/setup-java>
