@@ -1,5 +1,5 @@
 By default, the `oracle-actions/setup-java` action delegates the actual installation to `actions/setup-java` using its default input value.
-In order to use customized inputs for `actions/setup-java` step in your workflow run, you should disable the automatic delegation (`install: false`) and call the installation action with your custom input values.
+In order to use customized inputs for `actions/setup-java` step in your workflow run, you may suppress the automatic delegation (`install: false`) and call the installation action with your custom input values.
 
 For example:
 ```yaml
