@@ -1,1 +1,1 @@
-Welcome to the setup-java wiki!
+Welcome to the `oracle-actions/setup-java` wiki!
