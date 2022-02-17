@@ -21,7 +21,9 @@ jobs:
           distribution: jdkfile
           jdkFile: ${{ steps.download.outputs.archive }}
           java-version: ${{ steps.download.outputs.version }}
+          #
           # HERE BE CUSTOM INPUTS
+          #
       - run: java --version
 ```
 
