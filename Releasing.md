@@ -10,11 +10,11 @@ This model follows the [versioning guidance for authoring and consuming actions]
 ## Move `v1` to HEAD
 
 - Go to https://github.com/oracle-actions/setup-java/compare/v1...main
-  Should read like: _✅ Able to merge. These branches can be automatically merged._
+- Should read like: _✅ Able to merge. These branches can be automatically merged._
 - Click on "Create pull request".
-  Should read like: _User wants to merge N commits into `v1` from `main`_
 - Use `Move v1 to HEAD` as the PR title.
 - Verify it is fast-forward
+- Should read like: _User wants to merge N commits into `v1` from `main`_
 - Merge pull request: Create a merge commit
 - Confirm merge
 
