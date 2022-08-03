@@ -16,7 +16,7 @@ jobs:
           version: ...
           install: false # Suppress automatic delegation to `actions/setup-java`
       - name: 'Install Java Development Kit'
-        uses: actions/setup-java@v2
+        uses: actions/setup-java@v3
         with:
           distribution: jdkfile
           jdkFile: ${{ steps.download.outputs.archive }}
